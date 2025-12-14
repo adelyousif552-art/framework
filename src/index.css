@@ -1,0 +1,132 @@
+.navbar{
+  background-color: #2C3E50;
+  padding: 20px 0;
+}
+.navbar .nav-item .nav-link{
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  
+}
+.navbar-brand{
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+}
+.home_content{
+  background-color: #1ABC9C;
+}
+.home_content h3{
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+}
+.home_content .staricon i,.about .staricon i{
+  color: white;
+}
+
+ .staricon::after{
+  content: '';
+  width: 80px;
+  height: 4px;
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  left: 56%;
+}
+.staricon::before{
+  content: '';
+  width: 80px;
+  height: 4px;
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  right: 56%;
+  
+ 
+  
+  
+}
+.endpage{
+  background-color: #2C3E50;
+}
+.end_icon{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+.footer{
+  background-color: #1A252F;
+  
+  color:white;
+}
+.navbar-brand:focus, .navbar-brand:hover {
+
+  color: white;
+}
+.active{
+  background-color: #1ABC9C;
+  border-radius: 10px;
+  
+}
+.about{
+  background-color: #1ABC9C;
+}
+.portfolio .staricon::before,.portfolio .staricon::after{
+  background-color: black;
+  
+}
+
+.portfolio .staricon i{
+  color: black;
+}
+.portfolio{
+  margin-top: 100px;
+}
+.layer{
+  position: absolute;
+  inset: 0;
+  background-color: #1abc9cd4;
+  opacity: 0;
+  transition: all 0.8s;
+}
+.layer i{
+  font-size: 100px;
+  font-weight: bold;
+}
+.portfolio .inner:hover .layer{
+  opacity: 1;
+}
+.modal12{
+  z-index: 300000;
+}
+.img_modal{
+  
+  width: 40%;
+  
+  
+}
+.plus_button{
+  border: none;
+  background-color: transparent;
+}
+.contact{
+  margin-top: 100px;
+}
+.contact .staricon::after,.contact .staricon::before{
+  background-color: black;
+}
+.form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+  
+}
+.sub button{
+  background-color: #1ABC9C;
+}
+.btn:hover{
+  background-color: #1ABC9C;
+}
